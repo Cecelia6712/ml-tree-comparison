@@ -35,5 +35,5 @@ python run_all.py
 - 分类对比表格与回归剪枝前后的 MSE 对比，见终端输出。
 - 决策树结构图已自动保存至 `results/figures/` 目录。
 
-## 🛠️ 技术栈
+##  技术栈
 `Python` | `NumPy` | `scikit-learn` | `Matplotlib` | `Graphviz`
